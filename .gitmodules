@@ -1,0 +1,4 @@
+[submodule "backend"]
+	path = backend
+	url = https://github.com/jtxchen/jc-quant-engine
+	branch = feature/fastapi-backend
